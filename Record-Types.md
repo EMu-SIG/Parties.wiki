@@ -1,4 +1,5 @@
 # Standard Record Types
+Detailed information on the evolution and sign off for these is contained in the [eparties recordtypes googlesheet](https://docs.google.com/spreadsheets/d/1dm_x43D1Yp5Z1QkpqLB54Mxrgf6ojeLdBHdt4JkI66U)
 ## Address
 ## Collaboration
 ## Cultural Group
