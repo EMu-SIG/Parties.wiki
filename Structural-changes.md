@@ -1,7 +1,8 @@
 This is where we will keep track of signed off structural changes to the base EMu module. 
 
 ## Base Version Documentation: 
-### EMu version: v10 date tbd
+### EMu version: v10 
+* Delivery date: tbd
 
 ### Structural changes document versions: 
 * [Original Working Group - v1.0](https://github.com/user-attachments/files/20395471/WG_Copy_2023_0306_Parties_tab_redesign_v1_0.pdf)
