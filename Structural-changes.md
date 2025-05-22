@@ -10,6 +10,9 @@ This is where we will keep track of signed off structural changes to the base EM
 * [Revised Working Group Proposal Responses - v1.1](https://github.com/user-attachments/files/20395475/WG_Copy_2023_0306_Parties_tab_redesign_v1_1.pdf)
 * [FINAL PROPOSAL SUBMISSION TO AXIELL - v1.2](https://github.com/user-attachments/files/20395481/WG_Copy_2023_0306_Parties_tab_redesign_v1.2.FINAL.pdf)
 
+* [Working Group Tab Comparison Document](https://github.com/user-attachments/files/20396012/eparties_Tab_comparison_by_Institution.pdf)
+
+
 ## Subclassed Versions
 Note that we are also happy to host documentation of sub-classed parties modules as well. If you are interested in submitting your subclassed module to the repo please create an issue and let us know.
 
