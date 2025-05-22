@@ -5,12 +5,7 @@ This is where we will keep track of signed off structural changes to the base EM
 * Delivery date: tbd
 
 ### Structural changes document versions: 
-* [eparties Consolidation Recommendations v0.2](https://github.com/user-attachments/files/20395979/eparties_Consolidation_v0.2.pdf)
-* [First Working Group Proposal - v1.0](https://github.com/user-attachments/files/20395471/WG_Copy_2023_0306_Parties_tab_redesign_v1_0.pdf)
-* [Revised Working Group Proposal Responses - v1.1](https://github.com/user-attachments/files/20395475/WG_Copy_2023_0306_Parties_tab_redesign_v1_1.pdf)
-* [FINAL PROPOSAL SUBMISSION TO AXIELL - v1.2](https://github.com/user-attachments/files/20395481/WG_Copy_2023_0306_Parties_tab_redesign_v1.2.FINAL.pdf)
-
-* [Working Group Tab Comparison Document](https://github.com/user-attachments/files/20396012/eparties_Tab_comparison_by_Institution.pdf)
+* [FINAL PROPOSAL SUBMISSION TO AXIELL March 2025 - v1.2](https://github.com/user-attachments/files/20395481/WG_Copy_2023_0306_Parties_tab_redesign_v1.2.FINAL.pdf)
 
 
 ## Subclassed Versions
