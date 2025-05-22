@@ -6,4 +6,8 @@ This base module will be the standard module for new clients and existing client
 
 ## Working Documents
 * Client Wide Development MEETING NOTES [Rethinking the parties Module](https://github.com/user-attachments/files/20395889/eparties_Client_Wide_Development_MEETING_NOTES.pdf) October 2021-March 2025
+* [eparties Consolidation Recommendations v0.2](https://github.com/user-attachments/files/20395979/eparties_Consolidation_v0.2.pdf)
+* [First Working Group Proposal - v1.0](https://github.com/user-attachments/files/20395471/WG_Copy_2023_0306_Parties_tab_redesign_v1_0.pdf)
+* [Revised Working Group Proposal Responses - v1.1](https://github.com/user-attachments/files/20395475/WG_Copy_2023_0306_Parties_tab_redesign_v1_1.pdf)
+* [Working Group Tab Comparison Document](https://github.com/user-attachments/files/20396012/eparties_Tab_comparison_by_Institution.pdf)
 
