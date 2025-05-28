@@ -11,3 +11,6 @@ This base module will be the standard module for new clients and existing client
 * [Revised Working Group Proposal Responses - v1.1](https://github.com/user-attachments/files/20395475/WG_Copy_2023_0306_Parties_tab_redesign_v1_1.pdf)
 * [Working Group Tab Comparison Document](https://github.com/user-attachments/files/20396012/eparties_Tab_comparison_by_Institution.pdf)
 
+## Current Members
+- Manchester Museum [v6.5]
+ : John Peel ([john.peel@manchester.ac.uk](mailto:john.peel@manchester.ac.uk) ) → [johnwhpeel@gmail.com](mailto:johnwhpeel@gmail.com)
