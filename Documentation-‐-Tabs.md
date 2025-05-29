@@ -1,7 +1,11 @@
 ## Out-of the Box Tabs 
 ### [Specification v1.2](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw)
 #### Module Tabs
-
+**Status values**
+- REVIEWED: signed off by working group
+- MISSING: no description available
+- AMBIGUOUS: there is a working group description but it is not complete
+- UNDER-REVIEW: an existing description is under review by the working group
 
 | tab name | tab label | Status | Description | 
 | --- | --- | --- | -- |
