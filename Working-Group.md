@@ -45,7 +45,7 @@ This base module will be the standard module for new clients and existing client
 | Yale Peabody | EMu | [v9.0, testing 9.1] | Jessica Utrup, Gary Motz | 
 | NYBG  | EMu | v5.1 | Kim Watson |
 | Newfields | EMu | v6.1 - v6.4/6.5 “coming soon” | Samantha Norling |
-| Musée de l’histoire/Musée de la guerre [v5.1, moving to 9 by July 2023 (if it goes out in Feb 2023] | Annie Laflamme, Megan Gardiner, Drew Oliver | 
+| Musée de l’histoire/Musée de la guerre | EMu | v5.1, moving to 9 by July 2023 (if it goes out in Feb 2023] | Annie Laflamme, Megan Gardiner, Drew Oliver | 
 | Denver Museum of Nature & Science | EMu | v5.1, moving to 9 in 2024 hopefully |Laura Uglean Jackson |
 | Mutter Museum | EMu | v.8.0 | Lisa Geiger | 
 | Canadian Museum of Nature | EMu | v8.0, looking at 9 for next data integration | Sean Tudor | 
