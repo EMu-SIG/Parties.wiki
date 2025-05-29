@@ -13,8 +13,7 @@
 | | [Supervised tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.44jn0ixv2z8r) | [REVIEWED] Reverse attachment to Person records who have countersigned loan agreements by the current Party record. | 
 | | [Biography tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.omi6iww07qmz) | Missing description |
 | | [Synonymy tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.nr8pxxdvhs9y)
-| | [Affiliations tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.zaa8ye9zj9ch)
-> [REVIEWED] This tab is enabled on Person and Position records to associate them with Organization records.  
+| | [Affiliations tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.zaa8ye9zj9ch) | [REVIEWED] This tab is enabled on Person and Position records to associate them with Organization records. |
 | | [Names tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.18wg7gct8tfv) | [REVIEWED] This tab is a multi value table to allow us to record names that are associated with the person - multiple married names, birth names, americanized names, adoptive names, wartime names, etc. We then include these fields as an also search with the fields on the person tab to make sure we get accurate results. |
 | | [Roles tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.rbkgyk6hgtym) | missing descrpition |
 | | [History tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.yrbbzf8wx91l) | [REVIEWED] Used with the organization tab/ if record type = Organization ONLY to describe the history of the organization. |
