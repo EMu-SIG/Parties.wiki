@@ -11,16 +11,14 @@ This base module will be the standard module for new clients and existing client
 * [Revised Working Group Proposal Responses - v1.1](https://github.com/user-attachments/files/20395475/WG_Copy_2023_0306_Parties_tab_redesign_v1_1.pdf)
 * [Working Group Tab Comparison Document](https://github.com/user-attachments/files/20396012/eparties_Tab_comparison_by_Institution.pdf)
 
-## Current Members
+## Members
 ### Europe
-
 | Institution | System | Version | Contact |
 | ---| --- | ---| --- |
 | Manchester Museum | EMu | v6.5 | John Peel |
 | Museums & Galleries Edinburgh | EMu | v6.4 | Nico Tyack |
 | Bristol Museums | EMu | - | Suzy Murray |
 | Oxford University Museum of Natural History | EMu | v.6.3 | Sarah Joomun |
-
 
 ### APAC
 | Institution | System | Version | Contact |
@@ -33,7 +31,6 @@ This base module will be the standard module for new clients and existing client
 | University of Western Australia | EMu | 6.3 | Heather Boyd |
 | Edith Cowan University in Western Australia | EMu | 6.0 | Heather Boyd |
 | National Museum of Australia | EMu |v9 2024 | Janey Wood, Anita Meale, Jo Hamilton |
-
 
 ### North America
 | Institution | System | Version | Contact |
@@ -50,7 +47,7 @@ This base module will be the standard module for new clients and existing client
 | Mutter Museum | EMu | v.8.0 | Lisa Geiger | 
 | Canadian Museum of Nature | EMu | v8.0, looking at 9 for next data integration | Sean Tudor | 
 
-## Past Members
+### Past Members
 | Institution | System | Version | Contact |
 | ---| --- | ---| --- |
 | Art Gallery of South Australia  | EMu | v8.0 | Laura Masters |
