@@ -4,7 +4,7 @@
 
 
 | tab name | tab label | Status | Description | 
-| --- | --- | --- |
+| --- | --- | --- | -- |
 | | [Person tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.4d34og8) | [REVIEWED] | This tab is used to document details of a single individual. Fields on this tab are grouped for ease of use and to provide a single point of data entry for the user. Some of these fields may also be repeated on other tabs. Extra Notes: Donor information relates to this individual as a donor and potentially links to more detail in a CRM. |
 | | [Organisation tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.3rdcrjn) | [REVIEWED] | This tab is used to document details of an organisation, institution, company or group and the formal units that it is divided into. |
 | | [Associations tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.syoiza4oltsd) | [REVIEWED] | This tab allows the user to associate other party records with the one being documented/created. The inclusion of a role and date fields means that it can be used in combination with the Person record type to indicate changes in affiliation with an Organisation. |
