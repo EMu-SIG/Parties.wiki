@@ -49,3 +49,15 @@ This base module will be the standard module for new clients and existing client
 | Denver Museum of Nature & Science | EMu | v5.1, moving to 9 in 2024 hopefully |Laura Uglean Jackson |
 | Mutter Museum | EMu | v.8.0 | Lisa Geiger | 
 | Canadian Museum of Nature | EMu | v8.0, looking at 9 for next data integration | Sean Tudor | 
+
+## Past Members
+| Institution | System | Version | Contact |
+| ---| --- | ---| --- |
+| Art Gallery of South Australia  | EMu | v8.0 | Laura Masters |
+| Manchester Art Gallery
+| National Gallery of Australia | EMu | - | Jennifer Drysdale, Michael Elliott |
+| The City of Edinburgh Council | EMu | - | Suzy Murray |
+| New Jersey State Museum | EMu | - Jenny Martin |
+| NHM London | EMu | v6.5 - as of Monday | Dave Smith |
+| Yale Peabody | EMu | v9.0 | Larry Gall |
+
