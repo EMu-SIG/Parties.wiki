@@ -57,7 +57,7 @@ This base module will be the standard module for new clients and existing client
 | Manchester Art Gallery | EMu | - | John Peel |
 | National Gallery of Australia | EMu | - | Jennifer Drysdale, Michael Elliott |
 | The City of Edinburgh Council | EMu | - | Suzy Murray |
-| New Jersey State Museum | EMu | - Jenny Martin |
+| New Jersey State Museum | EMu | - | Jenny Martin |
 | NHM London | EMu | v6.5 - as of Monday | Dave Smith |
 | Yale Peabody | EMu | v9.0 | Larry Gall |
 
