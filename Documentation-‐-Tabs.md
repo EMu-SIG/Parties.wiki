@@ -15,10 +15,10 @@
 | | [Synonymy tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.nr8pxxdvhs9y) | [NO DESCRIPTION: issue #28](https://github.com/axiellpublic/Parties/issues/28) |
 | | [Affiliations tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.zaa8ye9zj9ch) | [REVIEWED] This tab is enabled on Person and Position records to associate them with Organization records. |
 | | [Names tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.18wg7gct8tfv) | [REVIEWED] This tab is a multi value table to allow us to record names that are associated with the person - multiple married names, birth names, americanized names, adoptive names, wartime names, etc. We then include these fields as an also search with the fields on the person tab to make sure we get accurate results. |
-| | [Roles tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.rbkgyk6hgtym) | [NO DESCRIPTION] |
+| | [Roles tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.rbkgyk6hgtym) | [NO DESCRIPTION: Issue #29](https://github.com/axiellpublic/Parties/issues/29) |
 | | [History tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.yrbbzf8wx91l) | [REVIEWED] Used with the organization tab/ if record type = Organization ONLY to describe the history of the organization. |
 | | [Military tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.cphgfnca3wuj) | [REVIEWED] This tab is used to record military information about a person. The summary on this tab can record more than one military affiliations pertaining to one party record. | 
-| | [Culture/Ethnicity tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.cwoku7vp815l) | [AMBIGUOUS] | 
+| | [Culture/Ethnicity tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.cwoku7vp815l) | [AMBIGUOUS: Issue #30](https://github.com/axiellpublic/Parties/issues/30) | 
 
 
 
