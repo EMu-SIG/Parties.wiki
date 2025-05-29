@@ -1,6 +1,8 @@
 ## Out-of the Box Tabs
 
 ## Client specific Tabs 
+These folders contain screenshots of tabs by version. They are specific to the institution that paid to have them developed.
+
 * [AllAddTab](https://drive.google.com/open?id=1awHnBCr2NAMlKTyI1rtsNCPTqBkddNRC&usp=drive_copy) googledrive
 * [AllAdmTab](https://drive.google.com/open?id=1MwJeBUWuLRuidsbIdTWGzJTgdN6Sckvp&usp=drive_copy) googledrive
 * [AllAdtTab](https://drive.google.com/open?id=1q4knrZD4RrKKS9o4o-1F5fkVlbBmI0G2&usp=drive_copy) googledrive
