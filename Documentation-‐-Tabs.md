@@ -7,7 +7,10 @@
 > Extra Notes: Donor information relates to this individual as a donor and potentially links to more detail in a CRM.
 
 * [Organisation tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.3rdcrjn)
+> [REVIEWED] This tab is used to document details of an organisation, institution, company or group and the formal units that it is divided into.
+
 * [Associations tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.syoiza4oltsd)
+
 * [Collaborations tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.h6nrb43e80bi)
 * [Address tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.8mbd8ecrvbui)
 * [References tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.4i7ojhp)
