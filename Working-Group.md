@@ -6,7 +6,9 @@ This base module will be the standard module for new clients and existing client
 
 ## Documentation
 ### Notes and Discussion Documents
-* Client Wide Development MEETING NOTES [Rethinking the parties Module](https://github.com/user-attachments/files/20395889/eparties_Client_Wide_Development_MEETING_NOTES.pdf) October 2021-March 2025
+* Client Wide Development - MEETING NOTES [Rethinking the parties Module](https://github.com/user-attachments/files/20395889/eparties_Client_Wide_Development_MEETING_NOTES.pdf) October 2021-March 2025
+* eparties Client Wide Development - v1.1 REVIEW COPY [Rethinking the parties Module](https://github.com/user-attachments/files/20507130/eparties_Client_Wide_Development_v1_1_REVIEW_COPY.pdf)
+
 
 ### Scoping and Proposals
 * [eparties Consolidation Recommendations v0.2](https://github.com/user-attachments/files/20395979/eparties_Consolidation_v0.2.pdf)
