@@ -54,7 +54,7 @@ This base module will be the standard module for new clients and existing client
 | Institution | System | Version | Contact |
 | ---| --- | ---| --- |
 | Art Gallery of South Australia  | EMu | v8.0 | Laura Masters |
-| Manchester Art Gallery
+| Manchester Art Gallery | EMu | - | John Peel |
 | National Gallery of Australia | EMu | - | Jennifer Drysdale, Michael Elliott |
 | The City of Edinburgh Council | EMu | - | Suzy Murray |
 | New Jersey State Museum | EMu | - Jenny Martin |
