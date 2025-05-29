@@ -1,5 +1,5 @@
 ## Out-of the Box Tabs 
-### Proposal v1.2
+### [Specification v1.2](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw)
 #### Module Tabs
 * [Person tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.4d34og8)
 * [Organisation tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.3rdcrjn)
