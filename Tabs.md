@@ -24,9 +24,7 @@
 | | [Roles tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.rbkgyk6hgtym) | [NO DESCRIPTION: Issue #29](https://github.com/axiellpublic/Parties/issues/29) | March 2025 | |
 
 | | [History tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.yrbbzf8wx91l) | [REVIEWED] | March 2025 | Used with the organization tab/ if record type = Organization ONLY to describe the history of the organization. |
-
 | | [Military tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=kix.cphgfnca3wuj) | [REVIEWED] | March 2025 | This tab is used to record military information about a person. The summary on this tab can record more than one military affiliations pertaining to one party record. | 
-
 | | [Culture/Ethnicity tab](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit#bookmark=id.cwoku7vp815l) | [AMBIGUOUS: Issue #30](https://github.com/axiellpublic/Parties/issues/30) | March 2025 | |
 
 
