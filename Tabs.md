@@ -1,6 +1,6 @@
 ## Out-of the Box Tabs 
 ### [Specification v1.2](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw)
-March 2025
+> March 2025
 #### Module Specific Tabs
 **Status values**
 - REVIEWED: signed off by working group
