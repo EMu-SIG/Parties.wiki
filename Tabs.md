@@ -1,6 +1,6 @@
 ## Out-of the Box Tabs 
 ### [Specification v1.2](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw)
-#### Module Tabs
+#### Module Specific Tabs
 **Status values**
 - REVIEWED: signed off by working group
 - MISSING: no description available
