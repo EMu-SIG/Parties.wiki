@@ -4,13 +4,15 @@ The parties module working group original remit was to overhaul to the parties m
 
 This base module will be the standard module for new clients and existing clients will be given the option to migrate to this new structure.
 
+_*No current contact information available_
+
 ## Members
 ### Europe
 | Institution | System | Version | Contact |
 | ---| --- | ---| --- |
 | Manchester Museum | EMu | v6.5 | John Peel |
 | Museums & Galleries Edinburgh | EMu | v6.4 | Nico Tyack |
-| Bristol Museums | EMu | - | Suzy Murray |
+| Bristol Museums | EMu | - | Suzy Murray* |
 | Oxford University Museum of Natural History | EMu | v.6.3 | Sarah Joomun |
 
 ### APAC
@@ -21,8 +23,8 @@ This base module will be the standard module for new clients and existing client
 | Bishop Museum | EMu | v6.4 | Melissa Tulig, Kasiah Ruddell |
 | National Portrait Gallery | EMu | - | Reneé Joyce | 
 | Australian Museum | EMu | v6.4 | Barbara Palmer |
-| University of Western Australia | EMu | 6.3 | Heather Boyd |
-| Edith Cowan University in Western Australia | EMu | 6.0 | Heather Boyd |
+| University of Western Australia | EMu | 6.3 | Heather Boyd* |
+| Edith Cowan University in Western Australia | EMu | 6.0 | Heather Boyd* |
 | National Museum of Australia | EMu |v9 2024 | Janey Wood, Anita Meale, Jo Hamilton |
 
 ### North America
