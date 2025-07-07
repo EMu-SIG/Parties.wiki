@@ -32,7 +32,6 @@ _*No current contact information available_
 | ---| --- | ---| --- |
 | Field Museum | EMu | v5.1, testing a flavour of v9 | Janeen Jones, Kate Webbink, Sharon Grant |
 | NMNH | EMu | v6.4 | Michelle Brown, Beth Gamble, Ducky |
-| NMAI | EMu | [v6.5, goal to update to 9 summer 2023] | Kara Lewis  
 | United States Holocaust Memorial Museum | EMu | [v6.5] | Heather Curtis |
 | Yale Peabody | EMu | [v9.0, testing 9.1] | Jessica Utrup, Gary Motz | 
 | NYBG  | EMu | v5.1 | Kim Watson |
@@ -52,4 +51,4 @@ _*No current contact information available_
 | New Jersey State Museum | EMu | - | Jenny Martin |
 | NHM London | EMu | v6.5 - as of Monday | Dave Smith |
 | Yale Peabody | EMu | v9.0 | Larry Gall |
-
+| NMAI | EMu | [v6.5, goal to update to 9 summer 2023] | Kara Lewis | 
