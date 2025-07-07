@@ -26,11 +26,11 @@ Detailed information on the evolution and sign off for these is contained in [re
 
 
 # Institution specific record types
-## Person String
+## [Person String](https://github.com/axiellpublic/Parties/issues/23)
 **Institution**: NHM
 **Definition**
 >To record a name which cannot be related any known individual.
-## Organisation String
+## [Organisation/Organization String](https://github.com/axiellpublic/Parties/issues/24)
 **Institution**: NHM
 **Definition**
 >To record a name which cannot be related any known organisation.
