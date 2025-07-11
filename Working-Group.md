@@ -11,8 +11,6 @@ _*No current contact information available_
 | Institution | System | Version | Contact |
 | ---| --- | ---| --- |
 | Manchester Museum | EMu | v6.5 | John Peel |
-| Museums & Galleries Edinburgh | EMu | v6.4 | Nico Tyack |
-| Bristol Museums | EMu | - | Suzy Murray* |
 | Oxford University Museum of Natural History | EMu | v.6.3 | Sarah Joomun |
 
 ### APAC
@@ -52,3 +50,5 @@ _*No current contact information available_
 | NHM London | EMu | v6.5 - as of Monday | Dave Smith |
 | Yale Peabody | EMu | v9.0 | Larry Gall |
 | NMAI | EMu | [v6.5, goal to update to 9 summer 2023] | Kara Lewis | 
+| Museums & Galleries Edinburgh | EMu | v6.4 | Nico Tyack |
+| Bristol Museums | EMu | - | Suzy Murray |
