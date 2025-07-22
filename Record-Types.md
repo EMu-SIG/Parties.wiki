@@ -51,65 +51,102 @@ religion, la langue, la cuisine, les comportements sociaux, l'art, la littératu
 - https://github.com/EMu-SIG/Parties/issues/8
 
 ## Estate
-### Description
-> EN - 
+`Description`
+> EN - Contains the name(s) of the Estate of an individual.
 
-> FR - 
+> FR - Contient le(s) nom(s) de la succession d'un individu.
+
+- https://github.com/EMu-SIG/Parties/issues/25
+
 ## Ethnicity
-### Description
-> EN - 
+`Description`
+> EN - The quality or fact of belonging to a population group or subgroup made up of people who share a common cultural background or descent. Ethnicity refers to markers acquired from the group with which one shares cultural, traditional, and familial bonds.
 
-> FR - 
+> FR - La qualité ou le fait d'appartenir à un groupe ou à un sous-groupe de population composé de personnes qui partagent une origine culturelle ou une descendance commune. L'ethnicité se réfère aux repères acquis du groupe avec lequel on partage des liens culturels, traditionnels et familiaux.
+
+- https://github.com/EMu-SIG/Parties/issues/9
+
 ## Family/Whānau
-### Description
-> EN - 
+`Description`
+> EN - An extended family or community of related families who live together in the same area.
 
-> FR - 
+> FR - Une famille élargie ou une communauté de familles apparentées qui vivent ensemble dans la même région.
+
+- https://github.com/EMu-SIG/Parties/issues/10
+
 ## Family
-### Description
-> EN - 
+`Description`
+> EN - Historical people, situations, or things existed in the past and are considered to be a part of history.
 
-> FR - 
+> FR - Les personnes, les situations ou les choses historiques qui ont existé dans le passé et qui sont considérées comme faisant partie de l'histoire.
+
+- https://github.com/EMu-SIG/Parties/issues/11
+
 ## Group
-### Description
-> EN - 
+`Description`
+> EN - A number of individuals assembled together or having some unifying relationship.
 
-> FR - 
+> FR - Un certain nombre d'individus rassemblés ou ayant une certaine relation d'unité. 
+
+- https://github.com/EMu-SIG/Parties/issues/7
+
 ## Historical Figure
-### Description
-> EN - 
+`Description`
+> EN - Historical people, situations, or things existed in the past and are considered to be a part of history.
 
-> FR - 
+> FR - Des personnes, des situations ou des choses historiques qui ont existé dans le passé et qui sont considérées comme faisant partie de l'histoire.
+
+- https://github.com/EMu-SIG/Parties/issues/26
+
 ## Iconographic
-### Description
-> EN - 
+`Description`
+> EN - Identification, description, classification, and interpretation of symbols, themes, and subject matter in the visual arts.
 
-> FR - 
+> FR - Identification, description, classification et interprétation des symboles, des thèmes et des sujets dans le domaine des arts visuels.
+
+- https://github.com/EMu-SIG/Parties/issues/12
+
 ## IH Herbarium
-### Description
-> EN - 
+`Description`
+> EN - The Index Herbariorum provides a global directory of herbaria and their associated staff. This searchable online index allows scientists rapid access to data related to 3,400 locations where a total of 350 million botanical specimens are permanently housed.
 
-> FR - 
+> FR - L'Index Herbariorum est un répertoire mondial des herbiers et de leur personnel. Cet index interrogeable en ligne permet aux scientifiques d'accéder rapidement aux données relatives à 3 400 sites où sont conservés en permanence un total de 350 millions de spécimens botaniques.
+
+- https://github.com/EMu-SIG/Parties/issues/13
+
+
 ## IH Person
 ### Description
-> EN - 
+> EN - The Index Herbariorum provides a global directory of herbaria and their associated staff. This searchable online index allows scientists rapid access to data related to 3,400 locations where a total of 350 million botanical specimens are permanently housed.
 
-> FR - 
+> FR - L'Index Herbariorum est un répertoire mondial des herbiers et de leur personnel. Cet index interrogeable en ligne permet aux scientifiques d'accéder rapidement aux données relatives à 3 400 sites où sont conservés en permanence un total de 350 millions de spécimens botaniques.
+
+- https://github.com/EMu-SIG/Parties/issues/14
+
 ## Individual
-### Description
-> EN - 
+`Description`
+> EN - A single human being as distinct from a group, class, or family.
 
-> FR - 
+> FR - Un être humain unique, distinct d'un groupe, d'une classe ou d'une famille.
+
+- https://github.com/EMu-SIG/Parties/issues/15
+
 ## Organisation /Organization
-### Description
-> EN - 
+`Description`
+> EN - An organized body of people with a particular purpose, especially a business, society, association.
 
-> FR - 
+> FR - Un groupe organisé de personnes ayant un but particulier, comme une entreprise, une société ou une association.
+
+- https://github.com/EMu-SIG/Parties/issues/16
+
 ## Person
-### Description
-> EN - 
+`Description`
+> EN - A single human being as distinct from a group, class, or family.
 
-> FR - 
+> FR - Un être humain unique, distinct d'un groupe, d'une classe ou d'une famille.
+
+- https://github.com/EMu-SIG/Parties/issues/17
+
 ## Position
 ### Description
 > EN - 
