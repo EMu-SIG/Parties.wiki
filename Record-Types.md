@@ -11,32 +11,45 @@ Detailed information on the evolution and sign off for these is contained in [re
 
 ## Attribution
 `Description`
-> EN - Suggest it may be by a particular artist (AL/CMH)an object closely associated with or belonging to a specific person, thing, or office (AL/CMH)
+> EN - Suggest it may be by a particular artist an object closely associated with or belonging to a specific person, thing, or office.
 
-> FR - Suggérer qu'il s'agit d'un artiste particulier (AL/MCH) / Un objet étroitement associé ou appartenant à une personne, une chose ou une fonction spécifique (AL/MCH) 
+> FR - Suggérer qu'il s'agit d'un artiste particulier (AL/MCH) / Un objet étroitement associé ou appartenant à une personne, une chose ou une fonction spécifique.
 
 - https://github.com/EMu-SIG/Parties/issues/21
 
 ## Collaboration
-### Description
-> EN - 
+`Description`
+> EN - Process of two or more people or organizations working together to achieve shared goals.
 
-> FR - 
+> FR - Processus par lequel deux ou plusieurs personnes ou organisations qui travaillent ensemble pour atteindre des objectifs communs.
+
+- https://github.com/EMu-SIG/Parties/issues/2
+
 ## Cultural Group
-### Description
-> EN - 
+`Description`
+> EN - A group of people who share a common race, religion, language, or other characteritics. A group that has different national or cultural traditions from the majority of the population.
 
-> FR - 
+> FR - Un groupe de personnes qui partagent une race, une religion, une langue ou d'autres caractéristiques. Un groupe dont les traditions nationales ou culturelles diffèrent de celles de la majorité de la population.
+
+- https://github.com/EMu-SIG/Parties/issues/3
+
 ## Culture
-### Description
-> EN - 
+`Description`
+> EN - Culture is the shared characteristics of a group of people, which encompasses , place of birth, religion, language, cuisine, social behaviors, art, literature, and music.
 
-> FR - 
+> FR - La culture est l'ensemble des caractéristiques communes à un groupe de personnes, qui englobe le lieu de naissance, la 
+religion, la langue, la cuisine, les comportements sociaux, l'art, la littérature et la musique.
+
+- https://github.com/EMu-SIG/Parties/issues/6
+
 ## Data Source
-### Description
-> EN - 
+`Description`
+> EN - A data source is the location where data that is being used or accessed comes from.
 
-> FR - 
+> FR - Une source de données est l'endroit d'où proviennent les données utilisées ou consultées.
+
+- https://github.com/EMu-SIG/Parties/issues/8
+
 ## Estate
 ### Description
 > EN - 
