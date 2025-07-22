@@ -7,12 +7,16 @@ Detailed information on the evolution and sign off for these is contained in [re
 
 >FR - Adresse physique ou postale. Un enregistrement "Adresse" peut être joint à l'onglet Associations d'un enregistrement "Personne" pour documenter davantage les personnes sans affiliation organisationnelle (p. ex. : donateurs) ou collaborations (p. ex. : mouvements).
 
+- https://github.com/EMu-SIG/Parties/issues/1
 
 ## Attribution
-### Description
-> EN - 
+`Description`
+> EN - Suggest it may be by a particular artist (AL/CMH)an object closely associated with or belonging to a specific person, thing, or office (AL/CMH)
 
-> FR - 
+> FR - Suggérer qu'il s'agit d'un artiste particulier (AL/MCH) / Un objet étroitement associé ou appartenant à une personne, une chose ou une fonction spécifique (AL/MCH) 
+
+- https://github.com/EMu-SIG/Parties/issues/21
+
 ## Collaboration
 ### Description
 > EN - 
