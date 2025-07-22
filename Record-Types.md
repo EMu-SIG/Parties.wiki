@@ -157,7 +157,7 @@ religion, la langue, la cuisine, les comportements sociaux, l'art, la littératu
 
 
 ## Reader
-### Description
+`Description`
 > EN - Name of reader registered to request to use/access collections [Only created/edited by individuals via IMu (and RealMe integration); Edit rights limited to only the Permissions tab for users]. Includes migrated legacy Reader records which are marked as 'Inactive' and not linked to IMu (or RealMe).
 
 > FR - Nom du lecteur enregistré pour demander l'utilisation/l'accès aux collections [Créé/modifié uniquement par des individus via IMu (et l'intégration RealMe) ; droits de modification limités à l'onglet « Permissions » pour les utilisateurs]. Comprend les anciens enregistrements de lecteurs migrés qui sont marqués comme « inactifs » et ne sont pas liés à IMu (ou RealMe). 
