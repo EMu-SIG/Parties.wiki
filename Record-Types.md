@@ -116,7 +116,7 @@ religion, la langue, la cuisine, les comportements sociaux, l'art, la littératu
 
 
 ## IH Person
-### Description
+`Description`
 > EN - The Index Herbariorum provides a global directory of herbaria and their associated staff. This searchable online index allows scientists rapid access to data related to 3,400 locations where a total of 350 million botanical specimens are permanently housed.
 
 > FR - L'Index Herbariorum est un répertoire mondial des herbiers et de leur personnel. Cet index interrogeable en ligne permet aux scientifiques d'accéder rapidement aux données relatives à 3 400 sites où sont conservés en permanence un total de 350 millions de spécimens botaniques.
@@ -148,26 +148,37 @@ religion, la langue, la cuisine, les comportements sociaux, l'art, la littératu
 - https://github.com/EMu-SIG/Parties/issues/17
 
 ## Position
-### Description
-> EN - 
+`Description`
+> EN - An individual's job title or a specific position at an organisation where the individual occupying the position is not named, and the organisation is the entity involved in the transaction.
 
-> FR - 
+> FR - Le titre d'emploi d'une personne ou une position spécifique au sein d'une organisation lorsque la personne occupant la position n'est pas nommée et que l'organisation est l'entité impliquée dans la transaction. 
+
+- https://github.com/EMu-SIG/Parties/issues/18
+
+
 ## Reader
 ### Description
-> EN - 
+> EN - Name of reader registered to request to use/access collections [Only created/edited by individuals via IMu (and RealMe integration); Edit rights limited to only the Permissions tab for users]. Includes migrated legacy Reader records which are marked as 'Inactive' and not linked to IMu (or RealMe).
 
-> FR - 
+> FR - Nom du lecteur enregistré pour demander l'utilisation/l'accès aux collections [Créé/modifié uniquement par des individus via IMu (et l'intégration RealMe) ; droits de modification limités à l'onglet « Permissions » pour les utilisateurs]. Comprend les anciens enregistrements de lecteurs migrés qui sont marqués comme « inactifs » et ne sont pas liés à IMu (ou RealMe). 
+
+- https://github.com/EMu-SIG/Parties/issues/19
+
 ## Staff
-### Description
-> EN - 
+`Description`
+> EN - Name of staff member [Only created/edited by Admin]Record for staff member, with sparse info (Newfields)
 
-> FR - 
+> FR - Nom du membre du personnel [Uniquement créé/édité par l'administrateur] Enregistrement d'un membre du personnel, avec peu d'informations (Newfields)
+
+- https://github.com/EMu-SIG/Parties/issues/20
+
 ## Ulan
-### Description
-> EN - 
+`Description`
+> EN - Union List of Artist Names®
 
-> FR - 
+> FR - Liste de l'Union des noms d'artistes
 
+- https://github.com/EMu-SIG/Parties/issues/22
 
 # Institution specific record types
 ## [Person String](https://github.com/axiellpublic/Parties/issues/23)
