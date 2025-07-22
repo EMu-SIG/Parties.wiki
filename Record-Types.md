@@ -2,15 +2,16 @@
 Detailed information on the evolution and sign off for these is contained in [record type definition issues](https://github.com/axiellpublic/Parties/issues?q=is%3Aissue%20label%3A%22record%20type%22) 
 - [original eparties recordtypes googlesheet](https://docs.google.com/spreadsheets/d/1dm_x43D1Yp5Z1QkpqLB54Mxrgf6ojeLdBHdt4JkI66U)
 ## Address
+## Attribution
 ## Collaboration
 ## Cultural Group
 ## Culture
-## Group
 ## Data Source
 ## Estate
 ## Ethnicity
 ## Family/Whānau
 ## Family
+## Group
 ## Historical Figure
 ## Iconographic
 ## IH Herbarium
@@ -21,7 +22,6 @@ Detailed information on the evolution and sign off for these is contained in [re
 ## Position
 ## Reader
 ## Staff
-## Attribution
 ## Ulan
 
 
