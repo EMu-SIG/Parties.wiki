@@ -1,8 +1,6 @@
 # Standard record types
 Detailed information on the evolution and sign off for these is contained in [record type definition issues](https://github.com/axiellpublic/Parties/issues?q=is%3Aissue%20label%3A%22record%20type%22) 
-- [original eparties recordtypes googlesheet](https://docs.google.com/spreadsheets/d/1dm_x43D1Yp5Z1QkpqLB54Mxrgf6ojeLdBHdt4JkI66U)
-
-[PartiesRecordTypes_eparties16Nov2026.csv](https://github.com/user-attachments/files/34937312/PartiesRecordTypes_eparties16Nov2026.csv)
+- [original eparties recordtypes documentation](https://github.com/user-attachments/files/34937312/PartiesRecordTypes_eparties16Nov2026.csv)
 
 
 ## Address
